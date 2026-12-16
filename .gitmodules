@@ -1,3 +1,6 @@
 [submodule "2024"]
 	path = 2024
 	url = git@github.com:Moutigll/ft_AoC.git
+[submodule "external/hajcrypt"]
+	path = external/hajcrypt
+	url = https://github.com/openhaj/hajcrypt.git
